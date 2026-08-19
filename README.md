@@ -67,15 +67,6 @@ En dehors de l'alternance, je développe plusieurs projets perso (jeux web multi
 
 ---
 
-### Activité GitHub
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lucacist&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=lucacist&hide_border=true" alt="GitHub streak" />
-</div>
-
----
-
 ### Connectons-nous
 
 <div align="left">
