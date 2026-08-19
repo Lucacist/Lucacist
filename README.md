@@ -60,10 +60,10 @@ En dehors de l'alternance, je développe plusieurs projets perso (jeux web multi
 
 ### Expériences & Formation
 
-- **Développeur Logiciel (Alternance)** — *ASSYSTEM* · 2025 – 2028
-- **Cycle Ingénieur en Informatique** — *CESI* · 2025 – 2028
-- **Développeur Web (Stage)** — *ASSYSTEM* · 2025
-- **Cycle Préparatoire Intégré** — *CESI* · 2023 – 2025
+- **Développeur Logiciel (Alternance)** - *ASSYSTEM* · 2025 - 2028
+- **Cycle Ingénieur en Informatique** - *CESI* · 2025 - 2028
+- **Développeur Web (Stage)** - *ASSYSTEM* · 2025
+- **Cycle Préparatoire Intégré** - *CESI* · 2023 - 2025
 
 ---
 
